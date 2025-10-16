@@ -1,0 +1,68 @@
+```mermaid
+graph TD
+    A[FileX Application] --> B[Top Bar]
+    A --> C[Sidebar]
+    A --> D[Main Content Area]
+    A --> E[Alerts Sidebar]
+    A --> F[Status Bar]
+    
+    B --> B1[Logo: FileX]
+    B --> B2[Title: Insider File Leak Detector]
+    B --> B3[Monitoring Status]
+    B --> B4[Action Buttons]
+    B --> B5[Folder Path]
+    
+    C --> C1[Logo Area]
+    C --> C2[Navigation List]
+    C --> C3[Utilities]
+    
+    C2 --> C21[Dashboard]
+    C2 --> C22[Logs]
+    C2 --> C23[Alerts]
+    C2 --> C24[Reports]
+    C2 --> C25[Statistics]
+    C2 --> C26[Help]
+    C2 --> C27[Settings]
+    
+    C3 --> C31[Theme Toggle]
+    C3 --> C32[Collapse Button]
+    
+    D --> D1[Summary Cards]
+    D --> D2[Quick Summary Panel]
+    D --> D3[Search/Filter Bar]
+    D --> D4[Charts and Table Area]
+    
+    D1 --> D11[Total Files]
+    D1 --> D12[Suspicious Files]
+    D1 --> D13[Last Scan]
+    D1 --> D14[Monitored Folders]
+    
+    D4 --> D41[Charts Pane]
+    D4 --> D42[Events Table]
+    
+    D41 --> D411[Events Over Time Chart]
+    D41 --> D412[Event Type Distribution]
+    D41 --> D413[Alert Severity Distribution]
+    D41 --> D414[File Activity Timeline]
+    
+    E --> E1[Alerts List]
+    E --> E2[Clear All Button]
+    
+    F --> F1[Status Message]
+    
+    style A fill:#f4f6f8,stroke:#0078D4,stroke-width:2px
+    style B fill:#ffffff,stroke:#e2e8f0,stroke-width:1px
+    style C fill:#ffffff,stroke:#e2e8f0,stroke-width:1px
+    style D fill:#ffffff,stroke:#e2e8f0,stroke-width:1px
+    style E fill:#ffffff,stroke:#e2e8f0,stroke-width:1px
+    style F fill:#0078D4,stroke:#0078D4,stroke-width:1px,color:#ffffff
+    
+    classDef card fill:#ffffff,stroke:#e2e8f0,stroke-width:1px,fill:#ffffff;
+    classDef primary fill:#0078D4,color:#ffffff;
+    classDef secondary fill:#00B8A9,color:#ffffff;
+    classDef alert fill:#D32F2F,color:#ffffff;
+    
+    class D11,D12,D13,D14 card
+    class B3 alert
+    class B4 primary
+```
